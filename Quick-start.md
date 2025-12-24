@@ -1,9 +1,5 @@
 # Rodas\Dotenvx library usage
 
-[Library files and description](library.md)
-
-## Example
-
 ```mermaid
 stateDiagram-v2
     state "Create decrypt middleware" as createMiddleware
