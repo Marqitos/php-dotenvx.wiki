@@ -31,4 +31,5 @@ run an external startup script for the application.
 application must be in separate environments, while maintaining security in each
 environment.
 
+- [Library details](Library-details)
 - [Quick Start](Quick-start)
